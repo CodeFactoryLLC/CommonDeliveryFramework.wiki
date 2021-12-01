@@ -1,4 +1,6 @@
-# The Common Delivery Framework project will be extended to take advantage of CodeFactory v1.5 and the updated workflow automation. The 2.0 release of Common Delivery Framework will include the following capabilities:
+# Roadmap
+
+## The Common Delivery Framework project will be extended to take advantage of CodeFactory v1.5 and the updated workflow automation. The 2.0 release of Common Delivery Framework will include the following capabilities:
 
 * Managed Exceptions - Standardized exception management using a standard set of managed exceptions.
 * Managed Dependency Injection - Standardized pattern for setting dependency injection in libraries. Auto generation of transient service registration by library.
