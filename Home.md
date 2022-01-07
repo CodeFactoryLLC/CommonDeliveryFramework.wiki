@@ -1,6 +1,6 @@
 # Roadmap
 
-## The Common Delivery Framework project will be extended to take advantage of CodeFactory v1.5 and the updated workflow automation. The 2.0 release of Common Delivery Framework will include the following capabilities:
+## The Common Delivery Framework project has been extended to take advantage of CodeFactory v1.5 and the updated workflow automation. The 2.0 release (currently beta) of Common Delivery Framework will include the following capabilities:
 
 * **Managed Exceptions** - Standardized exception management using a standard set of managed exceptions.
 * **Managed Dependency Injection** - Standardized pattern for setting dependency injection in libraries. Auto generation of transient service registration by library.
@@ -17,3 +17,5 @@
 *  **Web API Service Layer Generation** - Auto generation of web API service controllers from either a logic implementation or a repository implementation. This will include full model transformation, and all error management.
 * **Web API Abstraction Layer Generation** - Auto generation of a web API service abstraction layer from a rest service hosted in the solution. This will include the mapping JSON to and from application models. This will include the ability to send and raise managed exceptions as part of the abstraction.
 *  **Entity Framework POCO Repository Generation** - Ability to select Entity Framework POCO object and auto generate repository with the base definition and create, update, and delete implementations to be created automatically. This will include creation of the interface that defines the repository and the repository itself.
+
+[CDF 2.0 beta is now available!](https://github.com/CodeFactoryLLC/CommonDeliveryFramework/tree/Automation-Beta)
