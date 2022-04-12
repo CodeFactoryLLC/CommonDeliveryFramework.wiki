@@ -17,5 +17,3 @@
 *  **Web API Service Layer Generation** - Auto generation of web API service controllers from either a logic implementation or a repository implementation. This will include full model transformation, and all error management.
 * **Web API Abstraction Layer Generation** - Auto generation of a web API service abstraction layer from a rest service hosted in the solution. This will include the mapping JSON to and from application models. This will include the ability to send and raise managed exceptions as part of the abstraction.
 *  **Entity Framework POCO Repository Generation** - Ability to select Entity Framework POCO object and auto generate repository with the base definition and create, update, and delete implementations to be created automatically. This will include creation of the interface that defines the repository and the repository itself.
-
-[CDF 2.0 beta is now available!](https://github.com/CodeFactoryLLC/CommonDeliveryFramework/tree/Automation-Beta)
